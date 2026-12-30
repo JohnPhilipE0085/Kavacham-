@@ -1,0 +1,690 @@
+
+/* ========================================
+   OFFICER LOGIN PAGE
+======================================== */
+
+.officer-login-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  background: #f9f9fd;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px 16px;
+  box-sizing: border-box;
+
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #202124;
+}
+
+/* ========================================
+   LOGIN CARD
+======================================== */
+
+.officer-login-card {
+  width: 100%;
+  max-width: 548px;
+
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+
+  padding: 38px 40px;
+  box-sizing: border-box;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+/* ========================================
+   LOGO
+======================================== */
+
+.officer-login-logo {
+  width: 60px;
+  height: 60px;
+
+  margin: 0 auto 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #06264a;
+  border-radius: 13px;
+}
+
+.officer-login-logo svg {
+  width: 30px;
+  height: 30px;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.officer-login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.officer-login-header h1 {
+  font-size: 23px;
+  font-weight: 750;
+  margin: 0 0 12px;
+  color: #202124;
+}
+
+.officer-login-header p {
+  font-size: 15px;
+  color: #60636a;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ========================================
+   ROLE CONTAINER
+======================================== */
+
+.officer-role-container {
+  width: 100%;
+  height: 48px;
+
+  background: #efedf0;
+  border: 1px solid #d0cfd5;
+  border-radius: 11px;
+
+  padding: 5px;
+  box-sizing: border-box;
+
+  margin-bottom: 30px;
+}
+
+.officer-role-active {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 750;
+  color: #202124;
+}
+
+/* ========================================
+   FORM GROUP
+======================================== */
+
+.officer-form-group {
+  margin-bottom: 22px;
+}
+
+.officer-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+  color: #202124;
+  margin-bottom: 10px;
+}
+
+/* ========================================
+   INPUT FIELDS
+======================================== */
+
+.officer-form-group input {
+  width: 100%;
+  height: 52px;
+
+  background: #ffffff;
+  border: 1px solid #d0d1d6;
+  border-radius: 10px;
+
+  padding: 0 16px;
+  box-sizing: border-box;
+
+  font-family: inherit;
+  font-size: 15px;
+  color: #202124;
+
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.officer-form-group input::placeholder {
+  color: #92949b;
+}
+
+.officer-form-group input:focus {
+  background: #ffffff;
+  border-color: #06264a;
+  box-shadow: 0 0 0 3px rgba(6, 38, 74, 0.1);
+}
+
+.officer-form-group input:disabled {
+  background: #f7f8fa;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   PASSWORD HEADING
+======================================== */
+
+.officer-password-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.officer-forgot-button {
+  border: none;
+  background: transparent;
+  color: #06264a;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+
+  cursor: pointer;
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.officer-forgot-button:hover {
+  text-decoration: underline;
+}
+
+.officer-forgot-button:focus-visible,
+.officer-password-toggle:focus-visible,
+.officer-login-submit:focus-visible {
+  outline: 3px solid rgba(6, 38, 74, 0.25);
+  outline-offset: 3px;
+}
+
+/* ========================================
+   PASSWORD INPUT WRAPPER
+======================================== */
+
+.officer-password-wrapper {
+  position: relative;
+}
+
+.officer-password-wrapper input {
+  padding-right: 48px;
+}
+
+/* Show / Hide Password Button */
+
+.officer-password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: transparent;
+  border: none;
+
+  padding: 4px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.officer-password-toggle svg {
+  width: 21px;
+  height: 21px;
+
+  stroke: #555960;
+  stroke-width: 1.8;
+  fill: none;
+
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.officer-password-toggle:hover svg {
+  stroke: #06264a;
+}
+
+/* ========================================
+   ERROR MESSAGE
+======================================== */
+
+.officer-login-error {
+  color: #bd2525;
+  font-size: 13px;
+  margin: -5px 0 16px;
+  line-height: 1.45;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.officer-login-submit {
+  width: 100%;
+  height: 51px;
+
+  background: #06264a;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.officer-login-submit:hover {
+  background: #123b68;
+}
+
+.officer-login-submit:active {
+  transform: scale(0.99);
+}
+
+.officer-login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+  .officer-login-card {
+    max-width: 460px;
+    padding: 30px 24px;
+  }
+
+  .officer-login-header h1 {
+    font-size: 21px;
+  }
+
+  .officer-login-header p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 400px) {
+  .officer-login-card {
+    padding: 25px 19px;
+  }
+
+  .officer-login-logo {
+    width: 52px;
+    height: 52px;
+  }
+
+  .officer-login-header h1 {
+    font-size: 19px;
+  }
+
+  .officer-form-group input {
+    height: 47px;
+  }
+
+  .officer-login-submit {
+    height: 47px;
+  }
+
+  .officer-forgot-button {
+    font-size: 11px;
+  }
+}
+.officer-layout {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background: #f3f6fb;
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #172033;
+}
+
+/*
+  The sidebar is already rendered by OfficerNavbar.
+  Its width should match the width defined in your
+  OfficerNavbar CSS.
+*/
+
+.officer-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 0;
+  box-sizing: border-box;
+  background: #f3f6fb;
+}
+
+/* =====================================
+   PROFILE CONTENT
+===================================== */
+
+.officer-profile-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px clamp(20px, 4vw, 52px);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: left;
+}
+
+/* =====================================
+   PAGE HEADER
+===================================== */
+
+.officer-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 52px;
+}
+
+.officer-page-header h1 {
+  margin: 0 0 7px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.7px;
+}
+
+.officer-page-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #60636a;
+}
+
+/* =====================================
+   PROFILE CARD
+===================================== */
+
+.officer-profile-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e1e7f0;
+  border-radius: 16px;
+  padding: 28px;
+  box-sizing: border-box;
+  box-shadow: 0 8px 24px rgb(20 44 78 / 5%);
+}
+
+/* =====================================
+   PROFILE HEADER
+===================================== */
+
+.officer-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.officer-avatar {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #123f70, #08264a);
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  box-shadow: 0 8px 18px rgb(8 38 74 / 18%);
+}
+
+.officer-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.officer-name-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.officer-name-row h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.4px;
+}
+
+.officer-heading > p {
+  margin: 8px 0 0;
+  color: #60656f;
+  font-size: 14px;
+}
+
+.officer-status {
+  display: inline-flex;
+  align-items: center;
+  background: #e8f7ee;
+  color: #16703b;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =====================================
+   DIVIDER
+===================================== */
+
+.officer-profile-divider {
+  width: 100%;
+  height: 1px;
+  background: #e9edf3;
+  margin: 24px 0;
+}
+
+/* =====================================
+   OFFICER DETAILS
+===================================== */
+
+.officer-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 44px;
+  row-gap: 26px;
+}
+
+.officer-detail {
+  min-width: 0;
+}
+
+.officer-detail label {
+  display: block;
+  color: #6b7482;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.officer-detail p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #202b3b;
+  overflow-wrap: anywhere;
+}
+
+.officer-monospace {
+  font-family: monospace;
+  font-size: 15px !important;
+  font-weight: 600;
+}
+
+/* =====================================
+   PROFILE NOTE
+===================================== */
+
+.officer-profile-note {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.5;
+  background: #f7f9fc;
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+
+/* =====================================
+   STATISTICS
+===================================== */
+
+.officer-statistics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.officer-stat-card {
+  background: #ffffff;
+  border: 1px solid #e1e7f0;
+  border-radius: 14px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 6px 18px rgb(20 44 78 / 4%);
+}
+
+.officer-stat-card p {
+  margin: 0 0 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555b64;
+}
+
+.officer-stat-card h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.officer-stat-card.default h2 {
+  color: #171717;
+}
+
+.officer-stat-card.approved p,
+.officer-stat-card.approved h2 {
+  color: #15803d;
+}
+
+.officer-stat-card.rejected p,
+.officer-stat-card.rejected h2 {
+  color: #b91c1c;
+}
+
+.officer-stat-card.pending p,
+.officer-stat-card.pending h2 {
+  color: #b45309;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+  .officer-statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .officer-layout {
+    display: block;
+  }
+
+  .officer-sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    position: static;
+  }
+
+  .officer-nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .officer-nav-link {
+    flex: 0 0 auto;
+  }
+
+  .officer-profile-content {
+    padding: 28px 20px;
+  }
+
+  .officer-details-grid {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .officer-profile-content {
+    padding: 24px 16px;
+    gap: 20px;
+  }
+
+  .officer-profile-header {
+    align-items: center;
+    gap: 15px;
+  }
+
+  .officer-profile-card {
+    padding: 20px;
+  }
+
+  .officer-avatar {
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    border-radius: 18px;
+    font-size: 20px;
+  }
+
+  .officer-name-row h2 {
+    font-size: 20px;
+  }
+
+  .officer-heading > p {
+    line-height: 1.5;
+  }
+
+  .officer-statistics {
+    gap: 12px;
+  }
+
+  .officer-page-header h1 {
+    font-size: 24px;
+  }
+
+  .officer-stat-card {
+    padding: 16px;
+  }
+
+  .officer-stat-card h2 {
+    font-size: 22px;
+  }
+}

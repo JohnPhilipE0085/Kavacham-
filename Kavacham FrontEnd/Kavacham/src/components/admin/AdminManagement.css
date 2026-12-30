@@ -1,0 +1,239 @@
+.management-card {
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+}
+
+.management-table {
+  min-width: 620px;
+}
+
+.management-table th,
+.management-table td {
+  white-space: nowrap;
+}
+
+.management-primary-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.management-primary-cell strong {
+  color: #202124;
+  font-size: 13px;
+}
+
+.management-primary-cell small {
+  color: #60636a;
+  font-size: 11px;
+}
+
+.management-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 25px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.management-status.active {
+  background: #e8f5ed;
+  color: #17653a;
+}
+
+.management-status.blocked {
+  background: #fdecec;
+  color: #a32222;
+}
+
+.management-status.unavailable {
+  background: #f0f1f3;
+  color: #60636a;
+}
+
+.management-action,
+.management-cancel,
+.management-confirm {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, opacity 0.2s;
+}
+
+.management-action.block,
+.management-confirm.block {
+  background: #a32222;
+  color: #ffffff;
+}
+
+.management-action.block:hover:not(:disabled),
+.management-confirm.block:hover:not(:disabled) {
+  background: #871b1b;
+}
+
+.management-action.unblock,
+.management-confirm.unblock {
+  background: #17653a;
+  color: #ffffff;
+}
+
+.management-action.unblock:hover:not(:disabled),
+.management-confirm.unblock:hover:not(:disabled) {
+  background: #10532e;
+}
+
+.management-action:disabled,
+.management-cancel:disabled,
+.management-confirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.management-empty {
+  padding: 28px 18px !important;
+  color: #60636a;
+  text-align: center;
+  white-space: normal !important;
+  line-height: 1.6;
+}
+
+.management-feedback {
+  margin: 0 0 14px;
+  padding: 11px 14px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.management-retry {
+  margin-left: 12px;
+  padding: 4px 10px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.management-retry:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.management-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+  color: #60636a;
+  font-size: 13px;
+}
+
+.management-page-button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #343a40;
+  font: inherit;
+  cursor: pointer;
+}
+
+.management-page-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.management-error {
+  background: #fff1f1;
+  border-color: #f4caca;
+  color: #a32222;
+}
+
+.management-success {
+  background: #eef8f1;
+  border-color: #cce8d4;
+  color: #17653a;
+}
+
+.management-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(15, 23, 42, 0.48);
+}
+
+.management-confirmation {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18);
+}
+
+.management-confirmation h2 {
+  margin: 0 0 10px;
+  color: #202124;
+  font-size: 18px;
+}
+
+.management-confirmation p {
+  margin: 0;
+  color: #60636a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.management-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.management-cancel {
+  background: #ffffff;
+  border-color: #d1d5db;
+  color: #343a40;
+}
+
+.management-cancel:hover:not(:disabled) {
+  background: #f3f3f7;
+}
+
+@media (max-width: 550px) {
+  .management-card {
+    padding: 14px;
+  }
+
+  .management-confirmation {
+    padding: 20px;
+  }
+
+  .management-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .management-modal-actions button {
+    width: 100%;
+  }
+}
